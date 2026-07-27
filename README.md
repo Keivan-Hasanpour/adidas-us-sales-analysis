@@ -1,8 +1,8 @@
-# Adidas US Sales Analysis & Interactive Dashboard
+# Adidas US Sales Analysis 
 
 ## Project Overview
 
-This project presents a comprehensive Exploratory Data Analysis (EDA) and an interactive dashboard built using Python to analyze the Adidas US Sales dataset.
+This project presents a comprehensive Exploratory Data Analysis (EDA) .
 
 The objective is to transform raw sales data into meaningful business insights through data cleaning, visualization, and interactive reporting.
 
@@ -14,7 +14,7 @@ The objective is to transform raw sales data into meaningful business insights t
 - Perform exploratory data analysis (EDA)
 - Identify sales trends and business patterns
 - Compare sales performance across regions, retailers, products, and sales channels
-- Build an interactive dashboard using Plotly Dash
+
 
 ---
 
@@ -48,7 +48,7 @@ Main features include:
 - Matplotlib
 - Seaborn
 - Plotly
-- Plotly Dash
+
 
 ---
 
@@ -59,7 +59,7 @@ Main features include:
 3. Data Preprocessing
 4. Exploratory Data Analysis
 5. Business Insights
-6. Interactive Dashboard
+
 
 ---
 
@@ -110,19 +110,7 @@ Main features include:
 
 ---
 
-## Dashboard Features
 
-- Interactive KPI Cards
-- Dynamic Filters
-- Monthly Sales Trend
-- Region Analysis
-- Product Analysis
-- Sales Method Analysis
-- Heatmaps
-- Interactive Charts
-- Responsive Layout
-
----
 
 ## Key Insights
 
@@ -146,9 +134,8 @@ Adidas-US-Sales-Analysis
 ├── requirements.txt
 ├── assets
 │   └── style.css
-├── images
-│   ├── dashboard.png
-│   ├── sales_trend.png
+├── image
+   ├── sales_trend.png
 │   └── heatmap.png
 └── README.md
 ```
@@ -169,11 +156,6 @@ python app.py
 
 ---
 
-## Dashboard Preview
-
-> Add screenshots of your dashboard here.
-
----
 
 ## Skills Demonstrated
 

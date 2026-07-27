@@ -4,7 +4,7 @@
 
 This project presents a comprehensive Exploratory Data Analysis (EDA) .
 
-The objective is to transform raw sales data into meaningful business insights through data cleaning, visualization, and interactive reporting.
+The objective is to transform raw sales data into meaningful business insights through data cleaning, visualization.
 
 ---
 
